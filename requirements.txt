@@ -1,0 +1,12 @@
+# Closed-book Financial Chatbot Requirements
+# All packages are open-source and run locally
+
+# Core dependencies
+pandas>=2.0.0
+spacy>=3.7.0
+transformers>=4.30.0
+torch>=2.0.0
+
+# Note: After installing, download spaCy English model:
+# python -m spacy download en_core_web_sm
+
